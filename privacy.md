@@ -6,7 +6,7 @@ permalink: /privacy/
 # Privacy Policy for QuickInk
 
 **Effective date:** 1 October 2026
-**Last updated:** 19 December 2026
+**Last updated:** 21 December 2026
 
 This Privacy Policy explains how QuickInk — the QuickInk apps for iPhone and Android and the web app at quickink.org ("QuickInk", "the app", "we", "our") — handles your information. QuickInk is operated by **thoughtbasics**, Bengaluru, Karnataka, India — the "Data Fiduciary" under India's Digital Personal Data Protection Act, 2023 ("DPDP Act").
 
@@ -148,7 +148,7 @@ You have the right to: **access** a summary of your personal data and processing
 ## 10. Data retention and deletion
 
 - Your data is retained while your account is active. Items you move to Trash can be restored for 30 days; after that the app deletes them permanently.
-- Feedback you send, with its screenshots, diagnostics log and our replies, is kept while your account is active and deleted with your account.
+- Feedback you send, with its screenshots, diagnostics log and our replies, is kept after you delete your account, so we can go on fixing what you reported. It is no longer linked to your name or email address in our database. To have it deleted, write to us (Section 14).
 - What Ask, transcribed page changes and drawings read with Claude send to Anthropic is deleted by Anthropic within 30 days, or up to 2 years if its usage checks flag it (Section 4a).
 - A page's transcribed version, its accepted changes and your comments on it are deleted with the scan they belong to. A record that you asked for a transcribed page change or a meeting-minutes sort (which scan and when, not what was sent) is kept while your account is active, to apply the monthly limit.
 - Talk keeps no recording. The text of a talk is an Ask chat and is kept and deleted like your other content; the count of minutes you talked is kept while your account is active.

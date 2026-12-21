@@ -22,6 +22,8 @@ Open QuickInk → **Settings → Delete account** and confirm. Deletion is **imm
 
 Deletion covers: your account and profile, all synced content and media files (documents, scans, photos/videos, notes, voice notes and transcriptions, extracted and transcribed document text, Ask conversations, tasks, face data and trip records from earlier versions of the app and the web app), published pages and share links, album/document/chat memberships and your chat messages (from earlier versions of the app and the web app), push tokens registered by earlier versions, your analytics data (your analytics identity and usage events), and cached answers to your Ask questions. Content in shared spaces that other people still use (for example, a shared album's thread) loses your contributions but remains for its other members.
 
+Feedback you sent us, with its screenshots, diagnostics log and our replies, is not deleted with your account. Email us to have it deleted.
+
 Residual copies in encrypted backups are purged on the normal backup-rotation cycle, and certain security logs are retained for 180 days as required by Indian law (CERT-In directions), after which they are deleted.
 
 ### Option B — By email
