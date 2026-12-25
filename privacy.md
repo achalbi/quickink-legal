@@ -6,7 +6,7 @@ permalink: /privacy/
 # Privacy Policy for QuickInk
 
 **Effective date:** 1 October 2026
-**Last updated:** 25 December 2026
+**Last updated:** 26 December 2026
 
 This Privacy Policy explains how QuickInk — the QuickInk apps for iPhone and Android and the web app at quickink.org ("QuickInk", "the app", "we", "our") — handles your information. QuickInk is operated by **thoughtbasics**, Bengaluru, Karnataka, India — the "Data Fiduciary" under India's Digital Personal Data Protection Act, 2023 ("DPDP Act").
 
@@ -89,7 +89,7 @@ In the law office view you can write down more about a client than their contact
 
 For each case we keep what you recorded about the client's consent to AI: yes or no, the day and the time, and which account recorded it (Section 4b).
 
-For a case you can also write down what happened on a day and who said so, and keep a picture or PDF of the slip on which the client signed. Neither is sent to our AI providers, and no phone app shows them. The advocate can take them out while the case is there. **When the case is deleted they stay**, and so do the court PDFs you make, until the advocate's account is deleted.
+For a case you can also write down what happened on a day and who said so, and keep a picture or PDF of the slip on which the client signed. Neither is sent to our AI providers, and no phone app shows them. The advocate can take them out while the case is there. **When the case is deleted, what you wrote down stays**, and so do the court PDFs you make, until the advocate's account is deleted. **The signed slip is deleted after 3 years.** The 3 years count from the day the client no longer agrees, the day the case is closed or the day the case is deleted; when more than one of these happens, from the last of them. If the client agrees again or the case is opened again, that day no longer counts. If the advocate's account is deleted before the 3 years are over, the slip is deleted with it.
 
 For each document you add in the law office view we keep what its file was called and a fingerprint of the file, to notice when the same file is added again, and for a recording, whether you said that the others who speak agreed. When you change a Word file, its earlier versions are kept. All of this is deleted with the document.
 
@@ -197,7 +197,7 @@ You have the right to: **access** a summary of your personal data and processing
 - A page's transcribed version, its accepted changes and your comments on it are deleted with the scan they belong to. A record that you asked for a transcribed page change or a meeting-minutes sort (which scan and when, not what was sent) is kept while your account is active, to apply the monthly limit.
 - Talk keeps no recording. The text of a talk is an Ask chat and is kept and deleted like your other content; the count of minutes you talked is kept while your account is active.
 - The record of each reminder email (Section 2.11) is deleted after 90 days; that it was sent, and for which day, stays in the record of activity. Your settings for these emails are kept until you delete your account.
-- What a law office wrote down about a client (Section 2.12) is deleted when you delete that person. What happened in a case, the signed slip, the court PDFs and the record of activity (Sections 2.12 and 2.13) are kept until the advocate's account is deleted, unless they are taken out before, where that is possible.
+- What a law office wrote down about a client (Section 2.12) is deleted when you delete that person. What happened in a case, the court PDFs and the record of activity (Sections 2.12 and 2.13) are kept until the advocate's account is deleted, unless they are taken out before, where that is possible. A signed slip is deleted after 3 years, counted as Section 2.12 says, or with the advocate's account if that is sooner.
 - **Account deletion:** see [Delete your account](/delete-account/). Deletion removes your account record, synced content, media files, analytics data (your analytics identity and usage events) and cached answers to your Ask questions from our systems, subject to backup windows (up to 14 days, Section 5) and log-retention obligations under Indian law (CERT-In directions require certain security logs to be retained for 180 days).
 - Content you shared or published may remain with people who already downloaded it.
 - Dormant accounts may be deleted after prolonged inactivity following advance notice to your registered email.
